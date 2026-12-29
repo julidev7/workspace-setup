@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.vercel/
+.env*
+*.tsbuildinfo
+next-env.d.ts
+riset-3d/
+ref.png
+review*/
+*.log
